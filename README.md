@@ -18,6 +18,6 @@
 
 ## 预览
 
-![Theme Preview](https://raw.githubusercontent.com/your-username/trae-sci-fi-comfort-theme/main/preview.png)
+![Theme Preview](https://raw.githubusercontent.com/chaunceyXXX/theme/main/preview.png)
 
-*注意: 您需要将 `your-username` 和 `preview.png` 替换为您的 GitHub 用户名和预览图像的实际路径。*
+*注意: 您需要将 `preview.png` 替换为您的预览图像的实际路径。*
