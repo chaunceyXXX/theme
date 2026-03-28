@@ -1,0 +1,165 @@
+{
+  "$schema": "vscode://schemas/color-theme",
+  "name": "Trae Sci-Fi Comfort",
+  "type": "dark",
+  "colors": {
+    "activityBar.background": "#0F172A",
+    "activityBar.foreground": "#BBDEFB",
+    "activityBarBadge.background": "#42A5F5",
+    "activityBarBadge.foreground": "#0F172A",
+    "sideBar.background": "#121A29",
+    "sideBar.foreground": "#E3F2FD",
+    "sideBarSectionHeader.background": "#162033",
+    "sideBarSectionHeader.foreground": "#BBDEFB",
+    "editor.background": "#0D121F",
+    "editor.foreground": "#FFFFFF",
+    "editor.lineHighlightBackground": "#162033",
+    "editor.selectionBackground": "#2A4365",
+    "editorCursor.foreground": "#42A5F5",
+    "statusBar.background": "#0F172A",
+    "statusBar.foreground": "#B0BEC5",
+    "statusBarItem.activeBackground": "#162033",
+    "panel.background": "#121A29",
+    "panel.border": "#2A374D",
+    "panelTitle.activeForeground": "#42A5F5",
+    "button.background": "#162033",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#1E293B",
+    "input.background": "#162033",
+    "input.foreground": "#FFFFFF",
+    "input.border": "#2A374D",
+    "scrollbarSlider.background": "#2A374D",
+    "scrollbarSlider.hoverBackground": "#384A64",
+    "tab.activeBackground": "#121A29",
+    "tab.inactiveBackground": "#0F172A",
+    "tab.activeForeground": "#FFFFFF",
+    "tab.inactiveForeground": "#90A4AE",
+    "list.activeSelectionBackground": "#1E293B",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.inactiveSelectionBackground": "#162033",
+    "list.inactiveSelectionForeground": "#E3F2FD",
+    "list.hoverBackground": "#162033",
+    "notification.background": "#162033",
+    "notification.foreground": "#FFFFFF",
+    "dropdown.background": "#121A29",
+    "dropdown.foreground": "#FFFFFF",
+    "dropdown.border": "#2A374D"
+  },
+  "tokenColors": [
+    {
+      "name": "Comment",
+      "scope": "comment",
+      "settings": {
+        "foreground": "#78909C",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "String",
+      "scope": "string",
+      "settings": {
+        "foreground": "#A5D6A7"
+      }
+    },
+    {
+      "name": "Number",
+      "scope": "constant.numeric",
+      "settings": {
+        "foreground": "#FFCC80"
+      }
+    },
+    {
+      "name": "Keyword",
+      "scope": "keyword",
+      "settings": {
+        "foreground": "#82B1FF"
+      }
+    },
+    {
+      "name": "Function",
+      "scope": "entity.name.function",
+      "settings": {
+        "foreground": "#4FC3F7"
+      }
+    },
+    {
+      "name": "Variable",
+      "scope": "variable",
+      "settings": {
+        "foreground": "#E0E0E0"
+      }
+    },
+    {
+      "name": "Type",
+      "scope": "entity.name.type",
+      "settings": {
+        "foreground": "#B39DDB"
+      }
+    },
+    {
+      "name": "Class",
+      "scope": [
+        "entity.name.class",
+        "entity.name.type.class"
+      ],
+      "settings": {
+        "foreground": "#CE93D8"
+      }
+    },
+    {
+      "name": "Constant",
+      "scope": "constant",
+      "settings": {
+        "foreground": "#EF9A9A"
+      }
+    },
+    {
+      "name": "Support",
+      "scope": "support",
+      "settings": {
+        "foreground": "#4DD0E1"
+      }
+    },
+    {
+      "name": "Property",
+      "scope": "variable.other.property",
+      "settings": {
+        "foreground": "#80DEEA"
+      }
+    },
+    {
+      "name": "Punctuation",
+      "scope": "punctuation",
+      "settings": {
+        "foreground": "#B0BEC5"
+      }
+    },
+    {
+      "name": "Operator",
+      "scope": "keyword.operator",
+      "settings": {
+        "foreground": "#FFB74D"
+      }
+    },
+    {
+      "name": "Tag",
+      "scope": [
+        "entity.name.tag",
+        "meta.tag"
+      ],
+      "settings": {
+        "foreground": "#FF8A65"
+      }
+    },
+    {
+      "name": "Attribute",
+      "scope": [
+        "entity.other.attribute-name",
+        "meta.attribute"
+      ],
+      "settings": {
+        "foreground": "#AED581"
+      }
+    }
+  ]
+}

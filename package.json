@@ -1,0 +1,26 @@
+{
+    "name": "trae-sci-fi-comfort-theme",
+    "displayName": "Trae Sci-Fi Comfort Theme",
+    "description": "一个科幻感且护眼的Trae主题，使用柔和的蓝绿色调，减少眼部疲劳",
+    "version": "1.0.0",
+    "publisher": "YourPublisherName",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/YourUsername/trae-sci-fi-comfort-theme.git"
+    },
+    "engines": {
+        "vscode": "^1.0.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Trae Sci-Fi Comfort",
+                "uiTheme": "vs-dark",
+                "path": "./themes/trae-sci-fi-comfort.json"
+            }
+        ]
+    }
+}
