@@ -1,0 +1,41 @@
+{
+  "name": "eye-friendly-colorful",
+  "displayName": "护眼彩色主题",
+  "description": "护眼不刺眼的彩色VS Code主题，颜色丰富鲜艳，浅色冷暖平衡",
+  "version": "1.0.0",
+  "publisher": "custom-theme",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "light",
+    "colorful",
+    "eye-friendly",
+    "warm-cool",
+    "vibrant"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "护眼彩色主题",
+        "uiTheme": "vs",
+        "path": "./themes/eye-friendly-colorful.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/custom/eye-friendly-colorful"
+  },
+  "bugs": {
+    "url": "https://github.com/custom/eye-friendly-colorful/issues"
+  },
+  "homepage": "https://github.com/custom/eye-friendly-colorful#readme",
+  "dependencies": {
+    "vsce": "^2.15.0"
+  }
+}
